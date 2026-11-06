@@ -1,0 +1,16 @@
+CARVALHO WEB STUDIO
+
+1. Extraia TODO o ZIP (clique direito > Extrair tudo).
+2. Abra a pasta extraída.
+3. Dê duplo clique em index.html.
+
+Estrutura:
+index.html: conteúdo do site
+css/style.css: estilos
+js/script.js: menu, galeria, perguntas e orçamento
+imagens/: todas as imagens, incluindo Emunah
+
+Não precisa instalar Node, npm ou React. Pode editar no VS Code.
+Para publicar, envie index.html e as pastas css, js e imagens para o alojamento.
+Internet é necessária para fontes Google, abrir projetos externos e WhatsApp.
+O formulário prepara a mensagem; confirme o envio no WhatsApp.
