@@ -1,0 +1,127 @@
+#projetos {
+  padding-block: clamp(42px, 6vw, 72px);
+  background: #f5f8fd;
+}
+
+#projetos .section-heading {
+  margin-bottom: 24px;
+}
+
+.published-projects {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 1.8vw, 20px);
+}
+
+.published-project {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid #dce5f2;
+  border-radius: 14px;
+  background: #fff;
+  color: #061025;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.published-project:hover,
+.published-project:focus-visible {
+  border-color: #4874c5;
+  box-shadow: 0 12px 30px rgba(6, 16, 37, .1);
+}
+
+.published-project:focus-visible,
+.portfolio-models a:focus-visible {
+  outline: 3px solid #115cf6;
+  outline-offset: 4px;
+}
+
+.published-project-image {
+  aspect-ratio: 16 / 8;
+  overflow: hidden;
+  border-bottom: 1px solid #e8eef7;
+  background: #edf2fb;
+}
+
+.published-project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.published-project-copy {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 14px 15px 16px;
+}
+
+.published-project-copy h3 {
+  margin: 5px 0 12px;
+  font: 800 clamp(1.02rem, 1.6vw, 1.2rem)/1.2 Manrope, sans-serif;
+  letter-spacing: -.025em;
+}
+
+.published-project-copy p {
+  margin: 0 0 16px;
+  color: #48566c;
+  font-size: 1rem;
+}
+
+.published-project-copy .published-project-type {
+  margin: 0;
+  color: #164b9f;
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.published-project-link,
+.portfolio-models a {
+  color: #164b9f;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+.published-project-link {
+  margin-top: auto;
+}
+
+.portfolio-models {
+  margin-top: 20px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .published-projects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 400px) {
+  .published-project-copy {
+    padding-inline: 10px;
+  }
+}
+
+.published-project-image picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+@media (min-width: 761px) {
+  .published-project-image {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+.published-project-copy .published-project-description {
+  margin: 0 0 14px;
+  font-size: .9rem;
+  line-height: 1.45;
+}

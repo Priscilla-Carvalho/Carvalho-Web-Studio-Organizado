@@ -1,0 +1,57 @@
+.recruitment {
+  padding-block: clamp(36px, 5vw, 64px);
+  scroll-margin-top: 85px;
+  background: #f5f8fd;
+}
+
+.recruitment-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .62fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 52px);
+  padding: clamp(20px, 4vw, 44px);
+  border: 1px solid #dce5f2;
+  border-radius: 20px;
+  background: #fff;
+}
+
+.recruitment-card .section-heading {
+  margin: 0;
+}
+
+.recruitment-card .section-heading h2 {
+  font-size: clamp(1.95rem, 3.5vw, 2.8rem);
+}
+
+.recruitment-contact {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+}
+
+.recruitment-contact .button {
+  text-align: center;
+}
+
+.recruitment-contact p {
+  max-width: 34ch;
+  margin: 0;
+  color: #48566c;
+  font-size: .95rem;
+}
+
+@media (min-width: 981px) {
+  .main-nav {
+    gap: clamp(12px, 1.65vw, 28px);
+  }
+
+  .main-nav a[href="#trabalhe-connosco"] {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 700px) {
+  .recruitment-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
