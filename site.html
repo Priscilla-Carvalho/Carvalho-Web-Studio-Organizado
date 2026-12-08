@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carvalho Web Studio</title>
+  <script>
+    const home = new URL("index.html", window.location.href);
+    home.search = window.location.search;
+    home.hash = window.location.hash === "#projetos-na-pratica" ? "#projetos" : window.location.hash;
+    window.location.replace(home);
+  </script>
+</head>
+<body><p><a href="index.html">Abrir Carvalho Web Studio</a></p></body>
+</html>
