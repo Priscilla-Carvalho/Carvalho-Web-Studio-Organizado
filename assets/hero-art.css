@@ -1,0 +1,57 @@
+.hero-with-art {
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(120deg, #fff 30%, #eff5ff 75%, #e8f1ff);
+}
+
+.hero-with-art::before {
+  display: none;
+}
+
+.hero-with-art .hero-grid {
+  z-index: 1;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .94fr);
+  column-gap: 32px;
+}
+
+.hero-with-art .hero-copy {
+  min-width: 0;
+}
+
+.hero-art {
+  position: absolute;
+  inset: 0 0 0 41%;
+  pointer-events: none;
+  mask-image: linear-gradient(to right, transparent, #000 32%);
+}
+
+.hero-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+}
+
+@media (max-width: 980px) {
+  .hero-with-art {
+    display: block;
+    min-height: 0;
+  }
+
+  .hero-with-art .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding-bottom: 12px;
+  }
+
+  .hero-art {
+    position: relative;
+    inset: auto;
+    height: clamp(245px, 52vw, 430px);
+    mask-image: linear-gradient(to bottom, transparent, #000 22%);
+  }
+
+  .hero-art img {
+    object-position: right center;
+  }
+}

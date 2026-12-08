@@ -1,0 +1,70 @@
+.design-services {
+  padding-block: clamp(42px, 6vw, 72px);
+  background: #edf4ff;
+}
+
+.design-services .section-heading {
+  margin-bottom: 26px;
+}
+
+.design-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2.5vw, 24px);
+}
+
+.design-service-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #d5e1f3;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.design-example {
+  display: block;
+  aspect-ratio: 3 / 2;
+  background: #e7eef9;
+}
+
+.design-example:focus-visible {
+  outline: 3px solid #115cf6;
+  outline-offset: -4px;
+}
+
+.design-example img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.design-service-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(17px, 3vw, 28px);
+}
+
+.design-service-content h3 {
+  margin: 0 0 8px;
+  font: 800 clamp(1.25rem, 3vw, 1.55rem)/1.2 Manrope, sans-serif;
+}
+
+.design-service-content p {
+  margin: 0 0 18px;
+  color: #48566c;
+}
+
+.design-service-content .button {
+  margin-top: auto;
+  text-align: center;
+}
+
+@media (max-width: 680px) {
+  .design-services-grid {
+    grid-template-columns: 1fr;
+  }
+}

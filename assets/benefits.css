@@ -1,0 +1,56 @@
+#por-que-ter-um-site {
+  padding-block: clamp(32px, 5vw, 60px);
+  background: #edf4ff;
+  color: #101f38;
+  scroll-margin-top: 85px;
+}
+
+#por-que-ter-um-site::after {
+  display: none;
+}
+
+#por-que-ter-um-site .difference-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+}
+
+#por-que-ter-um-site .kicker {
+  margin-bottom: 12px;
+  color: #385172;
+}
+
+#por-que-ter-um-site h2 {
+  margin-bottom: 14px;
+  font-size: clamp(1.95rem, 3.7vw, 3.15rem);
+}
+
+#por-que-ter-um-site .difference-copy > p:not(.kicker) {
+  margin: 0 0 19px;
+  color: #40536f;
+  font-size: 1rem;
+}
+
+#por-que-ter-um-site .benefit-stack article {
+  display: block;
+  padding: 12px 0;
+  border-block: 0;
+}
+
+#por-que-ter-um-site .benefit-stack article + article {
+  border-top: 1px solid #cddbf1;
+}
+
+#por-que-ter-um-site .benefit-stack h3 {
+  font-size: 1.08rem;
+}
+
+#por-que-ter-um-site .benefit-stack p {
+  color: #40536f;
+}
+
+@media (max-width: 720px) {
+  #por-que-ter-um-site .difference-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

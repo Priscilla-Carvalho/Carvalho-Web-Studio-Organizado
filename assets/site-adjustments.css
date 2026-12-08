@@ -1,0 +1,99 @@
+.hero-showcase-image {
+  height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.hero-showcase-image img {
+  width: 112%;
+  max-width: none;
+  height: auto;
+  object-fit: contain;
+}
+
+.about-grid {
+  grid-template-columns: minmax(390px, 440px) 1fr;
+  gap: 58px;
+}
+
+.about-photo {
+  width: 100%;
+  max-width: 440px;
+  margin: 0;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 24px 60px rgba(6, 16, 37, 0.16);
+}
+
+.about-photo img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+@media (max-width: 800px) {
+  .reveal,
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .hero-showcase-image {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    transform: none;
+  }
+
+  .hero-showcase-image img {
+    width: 100%;
+  }
+
+  .about-section {
+    padding-block: 28px 34px;
+  }
+
+  .about-grid {
+    gap: 0;
+    padding: 0;
+  }
+
+  .about-photo {
+    display: none;
+  }
+
+  .about-copy .kicker {
+    margin-bottom: 12px;
+  }
+
+  .about-copy h2 {
+    margin-bottom: 14px;
+  }
+
+  .about-copy > p:not(.kicker) {
+    margin-block: 10px;
+  }
+
+  .about-points {
+    margin-top: 18px;
+  }
+}
+/* Keep the industries strip compact without changing its layout. */
+.logo-strip {
+  padding-block: 12px;
+}
+
+.logo-strip p {
+  margin-block: 0;
+}
+
+@media (max-width: 720px) {
+  .logo-strip p {
+    margin-bottom: 8px;
+  }
+}
