@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Sites profissionais, personalizados e responsivos para pequenos negócios em Portugal e no Brasil.">
+  <meta name="description" content="Sites profissionais para pequenos negócios a partir de 249€. Design personalizado, adaptado ao telemóvel e com contacto direto pelo WhatsApp.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_PT">
   <meta property="og:site_name" content="Carvalho Web Studio">
   <meta property="og:url" content="https://carvalhoweb.studio/">
   <meta property="og:title" content="Carvalho Web Studio — Sites que transformam visitas em clientes">
-  <meta property="og:description" content="Sites profissionais, personalizados e responsivos para pequenos negócios em Portugal e no Brasil.">
+  <meta property="og:description" content="Sites profissionais para pequenos negócios a partir de 249€. Design personalizado, adaptado ao telemóvel e com contacto direto pelo WhatsApp.">
   <meta property="og:image" content="https://carvalhoweb.studio/assets/partilha-carvalho-web-studio.png">
   <meta property="og:image:secure_url" content="https://carvalhoweb.studio/assets/partilha-carvalho-web-studio.png">
   <meta property="og:image:type" content="image/png">
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Logótipo da Carvalho Web Studio sobre fundo azul">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Carvalho Web Studio — Sites que transformam visitas em clientes">
-  <meta name="twitter:description" content="Sites profissionais, personalizados e responsivos para pequenos negócios em Portugal e no Brasil.">
+  <meta name="twitter:description" content="Sites profissionais para pequenos negócios a partir de 249€. Design personalizado, adaptado ao telemóvel e com contacto direto pelo WhatsApp.">
   <meta name="twitter:image" content="https://carvalhoweb.studio/assets/partilha-carvalho-web-studio.png">
   <title>Carvalho Web Studio — Sites que transformam visitas em clientes</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23061025'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%231b64f2' stroke-width='4'/%3E%3Cpath d='M23 22c-8 0-9 20 0 20 4 0 7-2 8-6' fill='none' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='m31 28 5 14 5-10 5 10 4-14' fill='none' stroke='%231b64f2' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -39,6 +39,22 @@
   <link rel="stylesheet" href="assets/services.css">
   <link rel="stylesheet" href="assets/benefits.css">
   <link rel="stylesheet" href="assets/design-services.css">
+
+  <style>
+    .pricing-offer{background:linear-gradient(135deg,#061025,#0e2451);color:#fff}
+    .pricing-card{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:clamp(28px,5vw,64px);align-items:center}
+    .pricing-card h2{font:800 clamp(2.2rem,4.5vw,3.8rem)/1.05 Manrope,sans-serif;letter-spacing:-.04em;margin:0 0 18px}
+    .pricing-card h2 em{font-style:normal;color:#7aaaff}
+    .pricing-card .kicker{color:#7aaaff}
+    .pricing-list,.recruitment-list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+    .pricing-list li,.recruitment-list li{position:relative;padding-left:28px}
+    .pricing-list li::before,.recruitment-list li::before{content:"✓";position:absolute;left:0;color:#4a8bff;font-weight:900}
+    .pricing-box{background:#fff;color:#061025;border-radius:24px;padding:30px;text-align:center;box-shadow:0 28px 70px rgba(0,0,0,.25)}
+    .pricing-box span{display:block;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:800;color:#5d6779}
+    .pricing-box strong{display:block;font:800 clamp(3rem,6vw,4.6rem)/1 Manrope,sans-serif;margin:8px 0}
+    .pricing-box small{display:block;margin-top:16px;color:#5d6779;line-height:1.5}
+    @media(max-width:800px){.pricing-card{grid-template-columns:1fr}}
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -46,7 +62,7 @@
       <a class="brand" href="index.html" aria-label="Carvalho Web Studio — início"><img src="assets/logo-light.webp" alt="Carvalho Web Studio"></a>
       <button class="menu-button" aria-label="Menu de navegação" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
       <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
-        <a class="active" href="index.html">Início</a><a href="#servicos">Serviços</a><a href="#processo">Como funciona</a><a href="#projetos">Projetos</a><a href="#trabalhe-connosco">Trabalhe connosco</a>
+        <a class="active" href="index.html">Início</a><a href="#servicos">Serviços</a><a href="#preco">Preço</a><a href="#processo">Como funciona</a><a href="#projetos">Projetos</a><a href="#trabalhe-connosco">Trabalhe connosco</a>
         <button class="button button-small open-quote">Pedir orçamento</button>
       </nav>
     </div>
@@ -58,8 +74,8 @@
         <div class="hero-copy reveal">
           <p class="kicker"><span></span> Design estratégico para pequenos negócios</p>
           <h1>O seu negócio merece um site que <em>trabalha por si.</em></h1>
-          <p class="hero-text">Criamos sites profissionais que passam confiança, apresentam o seu trabalho com clareza e facilitam o contacto de novos clientes.</p>
-          <div class="hero-actions"><button class="button open-quote">Quero o meu site</button><a class="text-link" href="#projetos">Conhecer projetos <span>↗</span></a></div>
+          <p class="hero-text">Criamos sites profissionais que passam confiança, apresentam o seu trabalho com clareza e facilitam o contacto de novos clientes. <strong>Site personalizado a partir de 249€.</strong></p>
+          <div class="hero-actions"><button class="button open-quote">Quero o meu site a partir de 249€</button><a class="text-link" href="#projetos">Conhecer projetos <span>↗</span></a></div>
           <div class="trust-row"><div><b>100%</b><span>adaptado ao telemóvel</span></div><div><b>Direto</b><span>ao WhatsApp</span></div><div><b>Único</b><span>para a sua marca</span></div></div>
         </div>
       </div>
@@ -97,6 +113,34 @@
         </div>
       </div>
     </section>
+
+    <section class="section pricing-offer" id="preco" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="pricing-card reveal">
+          <div>
+            <p class="kicker">Oferta para pequenos negócios</p>
+            <h2 id="pricing-title">Site personalizado<br><em>a partir de 249€</em></h2>
+            <p>Uma presença profissional, clara e pronta para receber pedidos pelo WhatsApp, sem pagar por funcionalidades de que o seu negócio ainda não precisa.</p>
+            <ul class="pricing-list">
+              <li>Design personalizado para a sua marca</li>
+              <li>Até 5 secções numa página principal</li>
+              <li>Adaptado ao telemóvel</li>
+              <li>Botão e formulário de contacto pelo WhatsApp</li>
+              <li>SEO básico e partilha nas redes sociais</li>
+              <li>2 rondas de ajustes incluídas</li>
+            </ul>
+          </div>
+          <div class="pricing-box">
+            <span>desde</span>
+            <strong>249€</strong>
+            <p>50% para reservar e iniciar<br>50% na entrega</p>
+            <button class="button open-quote">Pedir orçamento gratuito</button>
+            <small>Domínio, alojamento, loja online, páginas extra e funcionalidades especiais são orçamentados à parte. Prazo estimado após recebermos textos e fotografias.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section design-services" id="design-e-convites" aria-labelledby="design-title">
       <div class="container">
         <div class="section-heading">
@@ -218,13 +262,21 @@
       <div class="container">
         <div class="recruitment-card">
           <div class="section-heading">
-            <h2 id="recruitment-title">Trabalhe <em>connosco</em></h2>
-            <p><strong>Gosta de conversar, conhecer pessoas e criar novas ligações?</strong></p>
-            <p>Na Carvalho Web Studio, procuramos pessoas comunicativas, com iniciativa e vontade de trabalhar em equipa.</p>
+            <p class="kicker">Parceria comercial · Comissão</p>
+            <h2 id="recruitment-title">Ganhe <em>100€</em> por cliente confirmado</h2>
+            <p><strong>Gosta de conversar com donos de pequenos negócios e criar novas ligações?</strong></p>
+            <p>Procuramos parceiros comerciais independentes para apresentar a Carvalho Web Studio e trazer clientes interessados num site profissional. Nós tratamos da proposta, da produção e da entrega do site.</p>
+            <ul class="recruitment-list">
+              <li><strong>100€ de comissão</strong> por cada cliente confirmado</li>
+              <li>Colaboração freelance, <strong>sem salário fixo</strong></li>
+              <li>Comissão paga após a confirmação do primeiro pagamento do cliente</li>
+              <li>Condições combinadas por escrito antes de começar</li>
+              <li>Sem promessas ou descontos em nome do estúdio sem autorização</li>
+            </ul>
           </div>
           <div class="recruitment-contact">
-            <a class="button" href="https://wa.me/351937052221?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20colaborar%20com%20a%20Carvalho%20Web%20Studio%20na%20capta%C3%A7%C3%A3o%20de%20clientes.%0A%0ANome%3A%0ALocalidade%3A%0ABreve%20apresenta%C3%A7%C3%A3o%3A" target="_blank" rel="noopener">Tenho interesse</a>
-            <p>Apresente-se pelo WhatsApp e conte-nos um pouco sobre si. A partir daí, conversamos sobre como podemos trabalhar juntos.</p>
+            <a class="button" href="https://wa.me/351937052221?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20ser%20parceiro%20comercial%20da%20Carvalho%20Web%20Studio%20e%20ganhar%20comiss%C3%A3o%20por%20clientes%20confirmados.%0A%0ANome%3A%0ALocalidade%3A%0AExperi%C3%AAncia%20com%20vendas%20ou%20contacto%20com%20neg%C3%B3cios%3A" target="_blank" rel="noopener">Quero ser parceiro comercial</a>
+            <p>Apresente-se pelo WhatsApp e conte-nos onde vive e como pretende chegar a pequenos negócios. A partir daí, conversamos sobre as condições da parceria.</p>
           </div>
         </div>
       </div>
